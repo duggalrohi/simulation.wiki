@@ -10,4 +10,7 @@ Assume a 5 km by 5 km field having a 1 km deep reservoir initially at 150 deg C 
 
 For the detailed procedure to solve this problem, please see [Problem1](https://github.com/duggalrohi/simulation/wiki/Problem1)
 
+2. Lumped parameter model
+
+Assume a reservoir of volume 1 m3 initially at 10 bar pressure produced at a constant rate 0.0041667 kg/s. Take properties of water at ambient temperature. The rock density is 2650 kg/m3.
 
