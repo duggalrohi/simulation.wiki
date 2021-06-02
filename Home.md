@@ -15,3 +15,5 @@ For the detailed procedure to solve this problem, please see [Problem1](https://
 Assume a reservoir of volume 1 m3 initially at 10 bar pressure produced at a constant rate 0.0041667 kg/s. Take properties of water at ambient temperature. The rock density is 2650 kg/m3.
 
 ![one_cell_theo_book](https://github.com/duggalrohi/simulation/blob/2e5c3c1f46ac6d7b0a6b5d685d979af7fdae5a6f/images_conceptual_models/one_cell_lump_theo_book.png)
+
+For the detailed procedure to solve this problem, please see [Lumped parameter model theory book](https://github.com/duggalrohi/simulation/wiki/Lumped-parameter-model-theory-book)
