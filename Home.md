@@ -8,4 +8,6 @@ Assume a 5 km by 5 km field having a 1 km deep reservoir initially at 150 deg C 
 
 ![problem1](https://github.com/duggalrohi/simulation/blob/904c66447e213b97330fbd0e36fe119633bc3eb2/images_conceptual_models/problem1.png)
 
+For the detailed procedure to solve this problem, please see [Problem1](https://github.com/duggalrohi/simulation/wiki/Problem1)
+
 
