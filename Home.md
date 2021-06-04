@@ -17,3 +17,7 @@ Assume a reservoir of volume 1 m3 initially at 10 bar pressure produced at a con
 ![one_cell_theo_book](https://github.com/duggalrohi/simulation/blob/2e5c3c1f46ac6d7b0a6b5d685d979af7fdae5a6f/images_conceptual_models/one_cell_lump_theo_book.png)
 
 For the detailed procedure to solve this problem, please see [Lumped parameter model theory book](https://github.com/duggalrohi/simulation/wiki/Lumped-parameter-model-theory-book)
+
+3. one_cell_1e7_vol model
+
+Assume a reservoir of volume 1e7 m3 initially at 50 bar pressure and 140 deg C temperature produced at a constant rate 5 kg/s. 
