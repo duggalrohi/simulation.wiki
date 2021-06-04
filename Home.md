@@ -2,23 +2,17 @@
 This section will describe the steps involved in setting up and running a simulation in Waiwera.
 
 ## Description: Trials
-**1. Problem 1**
+**1. [Problem1](https://github.com/duggalrohi/simulation/wiki/Problem1)**
 
 Assume a 5 km by 5 km field having a 1 km deep reservoir initially at 150 deg C and 50 bar. The distance between production and injection well is 3 km. Both are located in the middle of the reservoir and 1 km away from the reservoir boundaries. The rock properties of the reservoir are as follows: porosity = 20 %, permeability = 1.2 mD, rock density = 2600 kg/m3, specific heat of the rock = 1000 J/kgK. The fluid is produced at 100 kg/s and reinjected back into the reservoir.
 
-For the detailed procedure to solve this problem, please see [Problem1](https://github.com/duggalrohi/simulation/wiki/Problem1)
-
-**2. Lumped parameter model**
+**2. [Lumped parameter model theory book](https://github.com/duggalrohi/simulation/wiki/Lumped-parameter-model-theory-book)**
 
 Assume a reservoir of volume 1 m3 initially at 10 bar pressure produced at a constant rate 0.0041667 kg/s. Take properties of water at ambient temperature. The rock density is 2650 kg/m3.
 
-For the detailed procedure to solve this problem, please see [Lumped parameter model theory book](https://github.com/duggalrohi/simulation/wiki/Lumped-parameter-model-theory-book)
-
-**3. one_cell_1e7_vol model**
+**3. [one_cell_1e7_vol](https://github.com/duggalrohi/simulation/wiki/one_cell_1e7_vol)**
 
 Assume a reservoir of volume 1e7 m3 initially at 50 bar pressure and 140 deg C temperature produced at a constant rate 5 kg/s. 
-
-For the detailed procedure to solve this problem, please see [one_cell_1e7_vol](https://github.com/duggalrohi/simulation/wiki/one_cell_1e7_vol)
 
 **4. [0.1_co2_2500_cells_25e9_vol](https://github.com/duggalrohi/simulation/wiki/0.1_co2_2500_cells_25e9_vol)**
 
