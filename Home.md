@@ -25,3 +25,7 @@ Assume a reservoir of volume 1e7 m3 initially at 50 bar pressure and 140 deg C t
 ![one_cell_1e7_vol](https://github.com/duggalrohi/simulation/blob/d95140faf64f3d7ebd114d4b0de5eab16304d8cd/images_conceptual_models/one_cell_1e7_vol.png)
 
 For the detailed procedure to solve this problem, please see [one_cell_1e7_vol](https://github.com/duggalrohi/simulation/wiki/one_cell_1e7_vol)
+
+**4. 0.1_co2_2500_cells_25e9_vol model**
+
+A reservoir at 100 bar and 300 deg C has a production and injection well. The fluid flows and injected back at the same rate of 100 kg/s with 10% by weight CO2 in it. The reservoir geometry is similar to [Problem1](https://github.com/duggalrohi/simulation/wiki/Problem1)
