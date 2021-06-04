@@ -21,3 +21,7 @@ For the detailed procedure to solve this problem, please see [Lumped parameter m
 3. one_cell_1e7_vol model
 
 Assume a reservoir of volume 1e7 m3 initially at 50 bar pressure and 140 deg C temperature produced at a constant rate 5 kg/s. 
+
+![one_cell_1e7_vol](https://github.com/duggalrohi/simulation/blob/d95140faf64f3d7ebd114d4b0de5eab16304d8cd/images_conceptual_models/one_cell_1e7_vol.png)
+
+For the detailed procedure to solve this problem, please see
