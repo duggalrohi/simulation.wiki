@@ -45,6 +45,8 @@ The original model contained only one production well, but with  a  highly  refi
 ## Problem 1: Avdonin model
 This   is   a   one-dimensional   radial   problem   with   steady single-phase  flow  and  unsteady  heat  transport.  Water  at temperature  160°C  is  injected  at  100  kg/s  into  a  170°C reservoir.  An  analytical  solution  (assuming  constant  fluid density,   viscosity   and  heat  capacity)  was  published  by Avdonin (1964).
 
+![problem1](https://github.com/duggalrohi/simulation/blob/79ff9aaad23053e53c6039a459d6ed9028ed505d/images_conceptual_models/benchmark_problems/problem1.png)
+
 [Problem 1](https://www.geothermal-energy.org/pdf/IGAstandard/NZGW/2017/056_Croucher-Final.pdf)
 
 ## Problem 2: Radial well test
