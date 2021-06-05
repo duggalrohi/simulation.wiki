@@ -61,17 +61,23 @@ We  used  a  slightly  modified  version  of  the  mesh  specified in   the   or
 ## Problem 4: Expanding two phase zone
 This  is  a  one-dimensional  vertical  model,  2  km  deep,  with an initially hydrostatic water column disturbed by constant-rate  mass   withdrawal  from  the  bottom  over  a   40-year period. The upper half of the model has lower permeability, and  the  initial  temperature  profile  is  piecewise  linear  with temperatures  of  310°C  at  the  bottom,  290°C  in  the  middle and  10°C  at  the  top.  This  problem  is  sufficiently  complex that   there   is   no   analytical   or   semi-analytical   solution available. Hence  we  compare  the  Waiwera  results  with those from the S-Cubed and AUTOUGH2 simulators.
 
+![problem4](https://github.com/duggalrohi/simulation/blob/08df09b585972b423c0d67954c7f581858c954de/images_conceptual_models/benchmark_problems/problem4.png)
+
 [Problem 4](https://www.geothermal-energy.org/pdf/IGAstandard/NZGW/2017/056_Croucher-Final.pdf)
 
 ## Lumped parameter CO2 problem
 This  simple  problem  was  described  by  O’Sullivan  et  al. (1985)   and   effectively   simulates   the   effect   of   CO2 on depletion  from  a  lumped  parameter  model.  It  provides  a simple but useful first benchmark for testing a simulator’s water-CO2mixture thermodynamics.The  single  1  m3cell  is  initially  at  temperature  260°C, vapour saturation 0.2 and CO2 partial pressure 30 bar. Fluid is  produced  at  a  constant  rate  of  5  kg/s.  Two  different  sets of  relative  permeability  curves  were  used  to  show  their effect  on  the  solution;  for  our  benchmarking  purposes  we simulated only the case using the Corey curves.
 
+![one_cell_co2_lumped](https://github.com/duggalrohi/simulation/blob/29d12bfd13d2d11bbc28e876395f941581157ccd/images_conceptual_models/benchmark_problems/one_cell_co2_lumped.png)
+
 [Lumped co2](https://www.geothermal-energy.org/pdf/IGAstandard/NZGW/2017/056_Croucher-Final.pdf)
 
 ## CO2 column problem
-For  a  more  complex  CO2test  we  used  the  vertical  column steady-state  model  from  O’Sullivan  et  al.  (1985).  The column is 1 km deep with a caprock zone (permeability 0.5 mD)  extending  to  a  depth  of  300  m,  below  which  is  a reservoir   zone   with   permeability   20   mD.   Atmospheric conditions  at  10°C  are  prescribed  at  the  top,  and  heat  and mass  are  injected  at  the  bottom  (2  kg/s  per  km2,  with enthalpy  1300  kJ/kg).  The  model  is  run  from  isothermal hydrostatic  initial  conditions  (with  no  CO2)  to  a  steady state.
+For  a  more  complex  CO2 test  we  used  the  vertical  column steady-state  model  from  O’Sullivan  et  al.  (1985).  The column is 1 km deep with a caprock zone (permeability 0.5 mD)  extending  to  a  depth  of  300  m,  below  which  is  a reservoir   zone   with   permeability   20   mD.   Atmospheric conditions  at  10°C  are  prescribed  at  the  top,  and  heat  and mass  are  injected  at  the  bottom  (2  kg/s  per  km2,  with enthalpy  1300  kJ/kg).  The  model  is  run  from  isothermal hydrostatic  initial  conditions  (with  no  CO2)  to  a  steady state.
 
 O’Sullivan  et  al.  (1985)  presented  results  from  the MULKOM  simulator  for  five  cases  with  increasing  CO2 content in the injected fluid. However it is not entirely clear how much CO2 was injected  in each case.  Their figures  10 and   11   indicate   that   the   cases   corresponded   to   partial pressures  of  CO2 of  0,  0.1,  1,  5  and  20  bar,  but  the  text suggests  that  these  values  may  have  referred  to  percentage mass   fractions   of   injected   CO2.   The   reported   partial pressures at the bottom of the model are also not consistent with the labelled values of input partial pressure.
+
+![co2_caprock_vap_sat](https://github.com/duggalrohi/simulation/blob/78fedb282d3792c899d285c7ee12204a92aa09cc/images_conceptual_models/benchmark_problems/co2_caprock_vap_sat.png)
 
 [co2 column](https://www.geothermal-energy.org/pdf/IGAstandard/NZGW/2017/056_Croucher-Final.pdf)
 
