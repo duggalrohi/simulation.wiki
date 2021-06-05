@@ -54,6 +54,8 @@ This   is   again   a   one-dimensional   radial   problem,   but simulates  pro
 
 We  used  a  slightly  modified  version  of  the  mesh  specified in   the   original   study.   The   original   mesh   specified   the positions of the “nodes”. However,  it  is not geometrically possible to construct a finite-volume mesh with cell centres at  the  specified  nodal  positions.  The  original  mesh  also used a relatively coarse discretisation near the well (the first cell having 0.5 m radial size). We used a mesh with slightly smaller  innermost  radial  mesh  sizes of  0.3,  0.4  and  0.6  m, and  increasing  logarithmically  after  that,  with  a  total  of  33 cells as opposed to the original 26.
 
+![problem2](https://github.com/duggalrohi/simulation/blob/3fdbdb6fbde98097c9861c9a92123937480d6fcd/images_conceptual_models/benchmark_problems/problem2.png)
+
 [Problem 2](https://www.geothermal-energy.org/pdf/IGAstandard/NZGW/2017/056_Croucher-Final.pdf)
 
 ## Problem 4: Expanding two phase zone
