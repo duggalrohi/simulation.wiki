@@ -18,6 +18,14 @@ The original authors ran the model using the MULKOM simulator for five cases wit
 ![](https://github.com/duggalrohi/simulation/blob/61a5cf5438be1ad3b121513d70bc1a81d8c10841/images_conceptual_models/benchmark_problems/co2_column.jpg)
 [co2 column problem](https://www.sciencedirect.com/science/article/pii/S0098300419310088?via%3Dihub)
 
+## 1-D 1 km vertical column
+The model domain for the problem is a onedimensional vertical column, 1 km deep, starting from isothermal hydrostatic conditions at a temperature of 20°C. Atmospheric pressure and temperature boundary conditions are applied at the top, and hot water with enthalpy 376.9
+kJ/kg (corresponding to approximately 90°C temperature) is injected at 10 kg/s at the bottom. Here we calculate the changing pressure and temperature profiles for this problem on a simple grid of 10 cells, with side length 100 m in each direction
+
+![1-D_1km_vertical_column](https://github.com/duggalrohi/simulation/blob/f7a0c71646cfdb296a7846b0243ff185a9b17b04/images_conceptual_models/benchmark_problems/1-D_1km_vertical_column.png)
+
+[see problem description and results](https://www.geothermal-energy.org/pdf/IGAstandard/NZGW/2015/71_Croucher.pdf)
+
 ## MINC column production test
 We  created  a  MINC  benchmark  test,  setting  up  a  simple  MINC  production  model  on  a  10-cell  1-D  vertical  column mesh. The model mesh extends from elevation 0 m down to -1000 m. Hot water at 240 °C is injected into the base of the model at  10-3  kg/m2/s  and  atmospheric  boundary  conditions  are  applied at the top (1 bar, 20°C). The single-porosity rock has permeability  100  mD  and  porosity  0.1.  Linear  relative  permeability  curves  and  a  pure  water  equation  of  state  are  used.   The   steady-state   solution   contains   a   steam   zone   extending over the upper 300 m of the mesh.  For the production run, fluid is extracted at 2.5×10e-3 kg/m2/s from a single well at elevation -350 m. MINC processing is applied  between  elevations  -100  m  down  to  -600  m.  Two levels of matrix rock cells are added with volume fractions of  0.3  and  0.6,  so  the  fracture  volume  fraction  is  0.1. Three  sets  of  fracture  planes  are  used,  with  fracture  spacing  5  m.  The fracture rock has permeability 100 mD and porosity  0.5, while  the  matrix  rock  has  permeability    0.001  mD  and  porosity 0.056. The production simulation is run for 90 days, with the time step set initially to 0.5 days and not allowed to exceed 3 days.
 
