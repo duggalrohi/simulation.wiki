@@ -7,7 +7,7 @@ This is a small 1-D vertical column model (1 km deep, with 10 cells measuring 10
 
 The model is run from 20 °C isothermal hydrostatic initial conditions (i.e. the steady-state solution without hot water injection). It uses IFC-67 water thermodynamics, rock permeability 10e−13 m2, porosity 0.1 and linear relative permeability curves. Steady state is considered achieved at time 10e15 s.
 
-![](https://github.com/duggalrohi/simulation/blob/61a5cf5438be1ad3b121513d70bc1a81d8c10841/images_conceptual_models/benchmark_problems/boiling_column_test_problem.jpg)
+![](https://github.com/duggalrohi/simulation/blob/b5c46af89f7b9a018da06621f74a9c35b67a9fd4/images_conceptual_models/benchmark_problems/boiling_column_test_problem.jpg)
 [boiling column test problem](https://www.sciencedirect.com/science/article/pii/S0098300419310088?via%3Dihub)
 
 ## CO2 column problem
