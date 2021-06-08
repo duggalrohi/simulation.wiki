@@ -18,6 +18,6 @@ Assume a reservoir of volume 1e7 m3 initially at 50 bar pressure and 140 deg C t
 
 A reservoir at 100 bar and 300 deg C has a production and injection well. The fluid flows and injected back at the same rate of 100 kg/s with 10% by weight CO2 in it. The reservoir geometry is similar to [Problem1](https://github.com/duggalrohi/simulation/wiki/Problem1)
 
-**5. simple MINC model**
+**5. [simple MINC model](https://github.com/duggalrohi/simulation/wiki/Simple-MINC-model)**
 
 Assume a model 1500m long at 120 deg C initial temperature. At one end, injection 50 deg C at 13 kg/s and production at other end 13 kg/s.
