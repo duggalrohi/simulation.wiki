@@ -15,3 +15,10 @@ with open("list1.txt", "w") as file:
 pyplot.rcParams['font.size'] = 18
 pyplot.rcParams["figure.figsize"] = (20,3)                  # inch
 pyplot.rcParams["font.family"] = "Times New Roman"
+
+
+from CoolProp.CoolProp import PropsSI
+rho_air = PropsSI('D','T',<Temp, K>,'P',<Pressure, Pa>,'<Fluid_Name>')                                 # kg/m3, density of air
+
+from iapws import IAPWS97
+water = IAPWS97(T = <Temp, degC>+273.15, P = <Pressure, bar>*1e-1)
